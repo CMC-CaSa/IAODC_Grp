@@ -2,16 +2,18 @@
 
 Applied projects on large language models: LoRA fine-tuning, retrieval-augmented generation (RAG), Langflow workflows, LLM failure analysis and web scraping. The work was done by AI trainees at CMC Casablanca-Settat. Course material is in French.
 
+The 2025/2026 work is in [`IA_2025_2026/`](IA_2025_2026/).
+
 ## Highlights
 
 | Project | What it shows |
 |---|---|
-| [WikiNLP Assistant](KELLA_OMAR/WikiNLP-Assistant/) | RAG assistant over Wikipedia, with tests, Docker and continuous integration |
-| [LoRA fine-tuning](Mohammed/projet_lora/) | Fine-tuning Qwen2.5-0.5B to classify IT support tickets |
-| [AI Failure Forensics](<Ziyad Mouchfiq/AI_Failure_Forensics/>) | Recording and diagnosing the failures of LLM applications |
-| [Food RAG chatbot](<Ziyad Mouchfiq/Ziyad_Food_RAG/>) | Question answering over a restaurant handbook |
-| [LLM demos](Ali_ennadafy/ai-demos-pratiques/) | Short examples of RAG, LLMs and transformers |
-| [`Supports_Stagiaires/`](Supports_Stagiaires/) | Explanatory PDF cards and Python exercises (in French) |
+| [WikiNLP Assistant](IA_2025_2026/KELLA_OMAR/WikiNLP-Assistant/) | RAG assistant over Wikipedia, with tests, Docker and continuous integration |
+| [LoRA fine-tuning](IA_2025_2026/Mohammed/projet_lora/) | Fine-tuning Qwen2.5-0.5B to classify IT support tickets |
+| [AI Failure Forensics](<IA_2025_2026/Ziyad Mouchfiq/AI_Failure_Forensics/>) | Recording and diagnosing the failures of LLM applications |
+| [Food RAG chatbot](<IA_2025_2026/Ziyad Mouchfiq/Ziyad_Food_RAG/>) | Question answering over a restaurant handbook |
+| [LLM demos](IA_2025_2026/Ali_ennadafy/ai-demos-pratiques/) | Short examples of RAG, LLMs and transformers |
+| [`Supports_Stagiaires/`](IA_2025_2026/Supports_Stagiaires/) | Explanatory PDF cards and Python exercises (in French) |
 
 ## Related repositories
 
