@@ -538,10 +538,11 @@ Aucune de ces offres ne garantit une disponibilite permanente.
 
 ## Licence et attribution
 
-Le code de ce projet est fourni a des fins pedagogiques.
+Le code de ce projet est fourni a des fins pedagogiques. Il n'a pas encore de licence
+open source.
 
 Les contenus textuels proviennent de **Wikipedia** et sont diffuses sous
-licence **CC BY-SA 4.0**. Chaque enregistrement collecte conserve son titre,
+licence **CC BY-SA 4.0** : voir [LICENSE-DATA.md](LICENSE-DATA.md). Chaque enregistrement collecte conserve son titre,
 son URL et sa licence, et l'interface affiche systematiquement les sources
 utilisees, conformement aux exigences d'attribution.
 
